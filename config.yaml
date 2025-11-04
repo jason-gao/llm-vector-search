@@ -1,0 +1,29 @@
+server:
+  host: "localhost"
+  port: 8080
+
+openai:
+  api_key: "${OPENAI_API_KEY}"
+  model: "gpt-3.5-turbo"
+  embed_model: "text-embedding-ada-002"
+  max_tokens: 1000
+  temperature: 0.7
+
+vector:
+  provider: "weaviate"
+  host: "localhost"
+  port: 8080
+  index: "documents"
+  dimension: 1536
+
+database:
+  host: "localhost"
+  port: 5432
+  user: "postgres"
+  password: "${DB_PASSWORD}"
+  dbname: "vectordb"
+  sslmode: "disable"
+
+logging:
+  level: "info"
+  format: "json"
